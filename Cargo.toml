@@ -1,0 +1,11 @@
+[package]
+name = "rs-fll"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+catppuccin-egui = { version = "5.7.0", default-features = false, features = ["egui33"] }
+eframe = "0.33.3"
+egui_extras = "0.33.3"
+env_logger = "0.11.8"
+rodio = "0.21.1"
