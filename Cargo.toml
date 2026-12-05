@@ -12,3 +12,4 @@ egui_extras = { version = "0.33.3", features = ["default", "all_loaders"] }
 env_logger = "0.11.8"
 rodio = "0.21.1"
 thread = "0.0.1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
