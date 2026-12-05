@@ -642,6 +642,7 @@ impl FLLRunner {
         if ui.add_enabled(!running, egui::Button::new("Load next match")).clicked() {
             self.config.timer_screens[i].current_match = self.config.timer_screens[i].next_game_buf;
             self.reset_match(i);
+            self.config.timer_screens[i].next_game_buf = self.config.timer_screens[i].current_match + 1;
         }
         ui.separator();
  
